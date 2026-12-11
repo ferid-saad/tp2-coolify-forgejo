@@ -16,6 +16,22 @@ Reachable, proxy Traefik démarré.
 
 ![Dashboard Coolify](captures/coolify-dashboard.png)
 ## Partie B : Forgejo et dépôt du portfolio
+
+### B.2 Configuration initiale
+| Champ | Valeur |
+|---|---|
+| Base de données | SQLite3 |
+| Domaine du serveur | 192.168.50.88 |
+| URL de base | http://192.168.50.88:3001/ |
+| Compte administrateur | ferid |
+
+### B.3 Dépôt du portfolio
+Dépôt public `portfolio` créé sur Forgejo, code poussé avec :
+`git remote add forgejo http://192.168.50.88:3001/<utilisateur>/portfolio.git`
+`git push -u forgejo main`
+
+![Dépôt Forgejo](captures/forgejo-repo.png)
+
 ## Partie C : Déploiement du portfolio
 ## Partie D : Webhook, rollback et supervision
 ## Partie E : Comparaison PaaS (Coolify) vs IaC (TP1)
