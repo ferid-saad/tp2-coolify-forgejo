@@ -9,6 +9,12 @@
 - Outils : Coolify, Forgejo, Traefik, Docker
 
 ## Partie A : Installation de Coolify
+
+Installation via le script officiel sur la VM Ubuntu 24.04 (192.168.50.88).
+Dashboard accessible sur http://192.168.50.88:8000, serveur localhost en état
+Reachable, proxy Traefik démarré.
+
+![Dashboard Coolify](captures/coolify-dashboard.png)
 ## Partie B : Forgejo et dépôt du portfolio
 ## Partie C : Déploiement du portfolio
 ## Partie D : Webhook, rollback et supervision
